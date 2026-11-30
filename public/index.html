@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Card Generator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <section class="form-section">
+      <h1>Create Your Card</h1>
+      <form id="cardForm">
+        <!-- Basic fields -->
+        <input type="text" id="name" placeholder="Name" required />
+        <input type="text" id="title" placeholder="Title" required />
+        <input type="url" id="avatar" placeholder="Avatar URL" required />
+        <input type="url" id="background" placeholder="Background URL" required />
+
+        <!-- Social links -->
+        <div class="social-group">
+          <input type="url" class="social-input" data-key="GitHub" placeholder="GitHub URL (optional)" />
+          <input type="url" class="social-input" data-key="LinkedIn" placeholder="LinkedIn URL (optional)" />
+          <input type="url" class="social-input" data-key="Twitter" placeholder="Twitter/X URL (optional)" />
+          <input type="url" class="social-input" data-key="Website" placeholder="Website URL (optional)" />
+        </div>
+
+        <!-- Tag input -->
+        <div class="tags-input">
+          <input type="text" id="tagEntry" placeholder="Add a skill & press Enter (max 6)" />
+          <div id="tagContainer" class="chip-list"></div>
+        </div>
+
+        <!-- Theme picker -->
+        <div class="theme-picker">
+          <label for="themeSelect">Theme:</label>
+          <select id="themeSelect">
+            <option value="Ocean">Ocean</option>
+            <option value="Sunset">Sunset</option>
+            <option value="Forest">Forest</option>
+            <option value="Midnight">Midnight</option>
+            <option value="Minimal">Minimal</option>
+          </select>
+        </div>
+
+        <button type="submit">Save Card</button>
+      </form>
+    </section>
+
+    <section class="preview-section">
+      <h2>Live Preview</h2>
+      <div id="previewCard" class="card skeleton"></div>
+    </section>
+
+    <section class="gallery-section">
+      <h2>Recent Cards</h2>
+      <div id="gallery" class="gallery-grid"></div>
+    </section>
+  </main>
+
+  <!-- Toast notification container -->
+  <div id="toast" class="toast hidden"></div>
+
+  <!-- html2canvas for PNG export -->
+  <script src="https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

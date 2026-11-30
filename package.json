@@ -1,0 +1,17 @@
+{
+  "name": "card-generator",
+  "version": "1.0.0",
+  "description": "Digital business card generator with themes, tags, social links, persistence, and gallery.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.21.0",
+    "helmet": "^7.2.0",
+    "express-rate-limit": "^7.3.0",
+    "nanoid": "^5.0.7"
+  }
+}
